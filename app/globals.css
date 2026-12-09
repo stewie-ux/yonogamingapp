@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+:root {
+  --background: #F5FAF2;
+  --surface: #FFFFFF;
+  --surface-hover: #EAF5E5;
+  --border: #D5E8CE;
+  --foreground: #18351B;
+  --muted: #71816D;
+  --primary: #19B80A;
+  --primary-hover: #128A08;
+  --accent: #FFD52A;
+  --accent-hover: #E5A900;
+}
+
+/* -------- FUCK, BC ---------- */
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* ------------------------ */
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee var(--marquee-duration, 40s) linear infinite;
+}
+
+.marquee:hover .marquee-track,
+.marquee:active .marquee-track {
+  animation-play-state: paused;
+}
+
+/* ----------- */
+@media (prefers-reduced-motion: reduce) {
+  .marquee {
+    overflow-x: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+}
