@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faMessage } from "@fortawesome/free-solid-svg-icons";
@@ -11,7 +12,7 @@ import { SITE_NAME, TELEGRAM_URL, WHATSAPP_URL } from "@/lib/site";
 
 export const metadata: Metadata = {
     title: "Contact Us",
-    description: `Get in touch with ${SITE_NAME}. Contact us through WhatsApp or Telegram.`,
+    description: `Contact ${SITE_NAME} for general inquiries, app information updates, broken links, suggestions, or website-related support through WhatsApp or Telegram.`,
     alternates: { canonical: "/contact" },
 };
 
@@ -20,9 +21,13 @@ export default function ContactPage() {
         <StaticPage title="Contact Us">
             <PageSection>
                 <p>
-                    Have a question, suggestion, or want to report a problem
-                    with an app? We'd be happy to hear from you. Choose your
-                    preferred way to contact us below.
+                    Have a question about {SITE_NAME}, noticed incorrect
+                    app information, or want to share a suggestion?
+                    We'd love to hear from you. Whether you need help
+                    with website-related information, want to report
+                    an outdated listing or broken link, or have a
+                    gaming app suggestion, feel free to reach out
+                    through one of the contact channels below.
                 </p>
             </PageSection>
 
@@ -43,7 +48,7 @@ export default function ContactPage() {
                             WhatsApp
                         </span>
                         <span className="mt-0.5 block text-xs text-[#71816D]">
-                            Chat with us directly
+                            Contact us for questions and inquiries
                         </span>
                     </span>
 
@@ -69,7 +74,7 @@ export default function ContactPage() {
                             Telegram
                         </span>
                         <span className="mt-0.5 block text-xs text-[#71816D]">
-                            Message us on Telegram
+                            Send us your questions and feedback
                         </span>
                     </span>
 

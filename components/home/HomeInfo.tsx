@@ -11,8 +11,9 @@ export default function HomeInfo() {
             {/* Tagline */}
             <div className="mx-auto max-w-6xl px-3 pt-2 sm:px-4">
                 <p className="text-center text-sm font-semibold leading-relaxed text-[#18351B] sm:text-base">
-                    Discover, explore and download your favourite gaming apps
-                    with <span className="font-extrabold text-[#19B80A]">{SITE_NAME}</span>.
+                    Explore a collection of Yono and Diwa gaming apps with
+                    <span className="font-extrabold text-[#19B80A]"> {SITE_NAME}</span>.
+                    Find app information, discover new games, and explore available download resources.
                 </p>
             </div>
 
@@ -32,17 +33,18 @@ export default function HomeInfo() {
                             </h2>
 
                             <p className="mt-1.5 text-xs leading-relaxed text-[#71816D] sm:text-sm">
-                                {SITE_NAME} is an independent platform that provides
-                                information and access to gaming applications. We do
-                                not own, develop, or operate the third-party apps
-                                listed on this website. All trademarks and app
+                                {SITE_NAME} is an independent informational platform that helps
+                                users discover and learn about third-party gaming applications.
+                                We do not develop, own, publish, or operate the applications
+                                featured on this website. All trademarks, logos, and application
                                 rights belong to their respective owners.
                             </p>
 
                             <p className="mt-2 text-xs leading-relaxed text-[#71816D] sm:text-sm">
-                                Before downloading or using any application, please
-                                review its details and applicable terms. For more
-                                information, read our{" "}
+                                App availability, features, eligibility requirements, and terms
+                                may vary depending on the application and your location. Always
+                                verify information through the official app provider before
+                                installing or using an application. Please read our{" "}
                                 <Link
                                     href="/disclaimer"
                                     className="font-bold text-[#128A08] underline decoration-[#19B80A]/40 underline-offset-2 transition-colors hover:text-[#19B80A]"
